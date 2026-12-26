@@ -12,7 +12,7 @@ function sendVerificationEmail($email, $name, $passwordHash, $city, $district, $
         $mail->Host       = 'smtp.gmail.com';               
         $mail->SMTPAuth   = true;                             
         $mail->Username   = 'ctis256projectsamfur@gmail.com';         
-        $mail->Password   = 'abls bjqy kqsu xian';                  
+        $mail->Password   = '****';                  
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;   
         $mail->Port       = 587;                              
 
